@@ -1,0 +1,46 @@
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background:; */
+  font-family: sans-serif;
+  background-image: linear-gradient(to bottom right, white, rgb(255, 129, 129));
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.icon {
+  position: relative;
+  cursor: pointer;
+  width: 70px;
+  height: 70px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: rgba(0, 0, 0, 1);
+}
+
+i {
+  font-size: 25px;
+}
+
+.text {
+  position: absolute;
+  top: -40px;
+  background-color: #2489ee;
+  color: white;
+  display: none;
+  padding: 5px 10px;
+}
+.icon:hover .text {
+  display: block;
+}
+
+.facebook {
+}
